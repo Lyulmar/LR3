@@ -16,7 +16,7 @@
 
 
 
-![Анимация](gif/demo.gif)
+![Демонстрация работы программы](<gif/demo.gif>)
 
 
 
@@ -36,7 +36,7 @@
 
 | ------ | ------ | ------ |
 
-| Python | Python / 3.9+ | PyCharm 2022 3.2 / VS Code |
+| Python | Python / 3.11.5 | PyCharm Community Edition 2023.2.1 |
 
 
 
