@@ -1,10 +1,10 @@
-\# Лабораторная работа по дисциплине "Компьютерная графика" №3
+# Лабораторная работа по дисциплине "Компьютерная графика" №3
 
 
 
-\[!\[Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)](https://github.com/Lyulmar/Funnel-in-OpenGL.git)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)](https://github.com/Lyulmar/Funnel-in-OpenGL.git)
 
-\[!\[License: MIT](https://img.shields.io/badge/License-MIT-violet.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-violet.svg)](https://opensource.org/licenses/MIT)
 
 
 
@@ -12,15 +12,15 @@
 
 
 
-\## Демонстрация выполнения работы программы
+## Демонстрация выполнения работы программы
 
 
 
-!\[Анимация](gif/demo.gif)
+![Анимация](gif/demo.gif)
 
 
 
-\## Описание задачи
+## Описание задачи
 
 
 
@@ -28,7 +28,7 @@
 
 
 
-\## Программа реализована на языке:
+## Программа реализована на языке:
 
 
 
@@ -40,23 +40,23 @@
 
 
 
-\## Используемые библиотеки:
+## Используемые библиотеки:
 
 
 
-\* `PyOpenGL` — для работы с трёхмерной графикой (OpenGL API)
+* `PyOpenGL` — для работы с трёхмерной графикой (OpenGL API)
 
-\* `PyOpenGL\_accelerate` — для ускорения вызовов OpenGL
+* `PyOpenGL_accelerate` — для ускорения вызовов OpenGL
 
-\* `glfw` — для создания оконного приложения и обработки событий
+* `glfw` — для создания оконного приложения и обработки событий
 
-\* `math` — для математических вычислений (sin, cos, π)
+* `math` — для математических вычислений (sin, cos, π)
 
-\* `time` — для измерения времени и анимации
+* `time` — для измерения времени и анимации
 
 
 
-\## Описание возможностей:
+## Описание возможностей:
 
 
 
@@ -64,13 +64,4 @@
 
 
 
-\## Установка и запуск:
-
-
-
-1\. Клонируйте репозиторий:
-
-```sh
-
-git clone https://github.com/Lyulmar/Funnel-in-OpenGL.git
 
